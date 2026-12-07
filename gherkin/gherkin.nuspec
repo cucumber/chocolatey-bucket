@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generated with JReleaser 1.27.0 at 2026-12-07T23:14:32.393451302Z -->
+<!-- Do not remove this test for UTF-8: if “Ω” doesn’t appear as greek uppercase omega letter enclosed in quotation marks, you should use an editor that supports UTF-8, not this one. -->
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <!-- required -->
+    <id>gherkin</id>
+    <version>0.1.2</version>
+    <authors>M.P. Korstanje</authors>
+    <description>Commandline interface to work with Gherkin documents
+</description>
+    <!-- optional -->
+    <title>Gherkin CLI</title>
+    <projectUrl>https://cucumber.io</projectUrl>
+    <copyright>2027 M.P. Korstanje</copyright>
+    <licenseUrl>https://github.com/cucumber/gherkin-cli/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <tags>cucumber gherkin cli</tags>
+    <summary>Commandline interface to work Gherkin documents</summary>
+    <projectSourceUrl>https://github.com/cucumber/gherkin-cli</projectSourceUrl>
+    <packageSourceUrl>https://github.com/cucumber/chocolatey-bucket</packageSourceUrl>
+    <docsUrl>https://cucumber.io</docsUrl>
+    <bugTrackerUrl>https://github.com/cucumber/gherkin-cli</bugTrackerUrl>
+    <releaseNotes>https://github.com/cucumber/gherkin-cli/releases/tag/v0.1.2</releaseNotes>
+    <iconUrl>https://cucumber.io/img/logo.svg</iconUrl>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
