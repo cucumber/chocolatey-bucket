@@ -1,0 +1,16 @@
+name: Trigger-gherkin
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  trigger:
+    uses: ./.github/workflows/choco.yaml
+    with:
+      choco-package-name: gherkin
+      choco-source: https://push.chocolatey.org/
+    secrets:
+      choco-api-key: ${{ secrets.CHOCOLATEY_API_KEY }}
