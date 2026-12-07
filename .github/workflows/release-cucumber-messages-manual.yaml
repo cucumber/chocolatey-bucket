@@ -24,7 +24,7 @@ jobs:
       - name: Find package
         shell: bash
         run: |
-          echo "PACKAGE_NAME=$(ls cucumber-messages-standalone/*.nuspec)" >> $GITHUB_ENV
+          echo "PACKAGE_NAME=$(ls cucumber-messages/*.nuspec)" >> $GITHUB_ENV
 
       - name: Pack
         shell: powershell
